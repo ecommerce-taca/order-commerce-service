@@ -1,0 +1,20 @@
+name: CI
+
+# Placeholder CI workflow for order-commerce-service.
+# Update test, build, and Docker push steps once service code and Dockerfile are added.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  placeholder:
+    name: Placeholder Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository files
+        run: |
+          echo "Placeholder CI workflow active for order-commerce-service."
+          ls -la
